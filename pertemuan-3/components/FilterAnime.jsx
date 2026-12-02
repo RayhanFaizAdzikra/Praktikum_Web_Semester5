@@ -65,18 +65,14 @@ export default function FilterAnime({ daftarAnime, semuaGenre }) {
         </select>
       </div>
 
-      <p className="mt-5 text-xs font-medium text-slate-500">
-        Menampilkan {animeTampil.length} dari {daftarAnime.length} judul
-      </p>
-
       {animeTampil.length > 0 ? (
-        <div className="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {animeTampil.map((anime) => (
             <AnimeCard key={anime.id} anime={anime} />
           ))}
         </div>
       ) : (
-        <div className="mt-4 rounded-2xl border border-dashed border-white/15 p-10 text-center">
+        <div className="mt-6 rounded-2xl border border-dashed border-white/15 p-10 text-center">
           <p className="text-3xl">📭</p>
           <p className="mt-3 font-semibold text-white">Judul tidak ditemukan</p>
           <p className="mt-1 text-sm text-slate-400">
