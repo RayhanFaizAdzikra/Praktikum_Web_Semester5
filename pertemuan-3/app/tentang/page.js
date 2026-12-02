@@ -1,10 +1,19 @@
 // app/tentang/page.js
 import Link from 'next/link';
 
-const teknologi = [
-  { nama: 'Next.js 16', ket: 'Framework dengan App Router dan Turbopack' },
-  { nama: 'React', ket: 'Library komponen antarmuka' },
-  { nama: 'Tailwind CSS', ket: 'Styling berbasis utility class' },
+const fitur = [
+  {
+    nama: 'Katalog Lengkap',
+    ket: 'Jelajahi anime serial dan film pilihan lengkap dengan genre, studio, dan sinopsis.',
+  },
+  {
+    nama: 'Cari dan Saring',
+    ket: 'Temukan tontonan favorit dengan cepat lewat pencarian, tipe, dan genre.',
+  },
+  {
+    nama: 'Simpan Favorit',
+    ket: 'Tandai judul yang kamu suka agar mudah dicari lagi nanti.',
+  },
 ];
 
 export default function TentangPage() {
@@ -16,14 +25,14 @@ export default function TentangPage() {
           Tentang NimeList
         </h1>
         <p className="mt-3 max-w-2xl leading-relaxed text-slate-300">
-          NimeList adalah katalog film dan anime sederhana yang dibuat sebagai
-          tugas praktikum Next.js. Datanya disimpan secara lokal, sehingga
-          fokus pembelajaran ada pada routing, layout, dan komponen.
+          NimeList adalah tempat untuk menemukan anime dan film anime yang
+          pas buat ditonton berikutnya. Semua judul dirangkum dengan ringkas,
+          jadi kamu bisa memilih tanpa harus membuka banyak situs.
         </p>
       </div>
 
       <div className="grid gap-4 sm:grid-cols-3">
-        {teknologi.map((item) => (
+        {fitur.map((item) => (
           <div
             key={item.nama}
             className="rounded-2xl border border-white/10 bg-white/5 p-5"
